@@ -52,9 +52,10 @@
     { name: 'tlk-visual', version: '0.2.0', license: 'GPL-3.0-or-later', description: 'Real-time screen colour engine - brightness, contrast, gamma, temperature and night vision written to the display gamma ramp.', homepage: 'https://github.com/Talkdedsec/tlk-visual', arch: ['64bit'], shims: ['talkdedsec-visual'] },
     { name: 'tlk-tune', version: '0.2.0', license: 'MIT', description: 'Terminal music player: album art, synced lyrics, ten-band equaliser, mouse and keyboard.', homepage: 'https://github.com/Talkdedsec/tlk-tune', arch: ['64bit'], shims: ['tlk-tune', 'tune'] },
     { name: 'wsmf', version: '0.1.1', license: 'MIT', description: 'Finds out which Windows application steals your keyboard focus, and stops it. Tray program, no keyboard hook.', homepage: 'https://github.com/Talkdedsec/tlk-wsmf', arch: ['64bit'], shims: ['wsmf'] },
-    { name: 'tlk-pdf', version: '1.0.1', license: 'MIT', description: 'PDF editor that runs on your device: text, signatures, form filling, highlights, white-out, merge, split, reorder and rotate pages.', homepage: 'https://github.com/Talkdedsec/tlk-pdf', arch: ['64bit'], shims: ['tlk-pdf'] }
+    { name: 'tlk-pdf', version: '1.0.1', license: 'MIT', description: 'PDF editor that runs on your device: text, signatures, form filling, highlights, white-out, merge, split, reorder and rotate pages.', homepage: 'https://github.com/Talkdedsec/tlk-pdf', arch: ['64bit'], shims: ['tlk-pdf'] },
+    { name: 'seesent', version: '0.2.0', license: 'MIT', description: 'See what the apps on your Windows PC send, and where it goes: servers, amounts, files, history, alerts and blocking.', homepage: 'https://talkdedsec.github.io/seesent/', arch: ['64bit'], shims: ['SeeSent'] }
   ];
-  const ACC = { 'tlk-tune': '#ff8a1f', wsmf: '#6cb2ff', 'tlk-visual': '#b5f23d', wymcmd: '#3fe0a5', 'tlk-pdf': '#ff6b8b' };
+  const ACC = { 'tlk-tune': '#ff8a1f', wsmf: '#6cb2ff', 'tlk-visual': '#b5f23d', wymcmd: '#3fe0a5', 'tlk-pdf': '#ff6b8b', seesent: '#e4572e' };
   function shimsOf(bin) {
     const list = Array.isArray(bin) ? bin : bin ? [bin] : [];
     return list.map(b => Array.isArray(b) ? (b[1] || b[0].replace(/\.exe$/i, '')) : String(b).replace(/\.exe$/i, '').split(/[\\/]/).pop());
