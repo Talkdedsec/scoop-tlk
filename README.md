@@ -31,7 +31,7 @@ scoop install tlk/tlk-see
 scoop install tlk/seesent
 ```
 
-`wymcmd` ships x64 and arm64 builds and Scoop picks the right one. The rest are x64 only.
+`wymcmd` here is v1, which stays at 0.4.4 and no longer gets updates; [v2](https://github.com/Talkdedsec/tlk-wymcmd) is a separate download. It ships x64 and arm64 builds and Scoop picks the right one. The rest are x64 only.
 `tlk-tune` installs under two names, `tlk-tune` and `tune`. `tlk-pdf` adds a Start menu entry and a `tlk-pdf` command that opens a file: `tlk-pdf form.pdf`.
 
 ## Verifying what you installed

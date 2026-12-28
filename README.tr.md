@@ -31,7 +31,7 @@ scoop install tlk/tlk-see
 scoop install tlk/seesent
 ```
 
-`wymcmd` x64 ve arm64 derlemeleriyle gelir, Scoop doğru olanı seçer. Diğerleri yalnızca x64.
+Buradaki `wymcmd` v1'dir; 0.4.4'te kalır ve artık güncellenmez, [v2](https://github.com/Talkdedsec/tlk-wymcmd) ayrıca indirilir. x64 ve arm64 derlemeleriyle gelir, Scoop doğru olanı seçer. Diğerleri yalnızca x64.
 `tlk-tune` iki adla kurulur: `tlk-tune` ve `tune`. `tlk-pdf` Başlat menüsüne eklenir ve dosya açan bir `tlk-pdf` komutu getirir: `tlk-pdf form.pdf`.
 
 ## Kurduğun şeyi doğrulamak
